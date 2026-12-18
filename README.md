@@ -8,7 +8,7 @@ instead of relying on impressions.
 
 ## What's here
 
-- `dataset.jsonl` — 60 test cases drawn from real production rules, not
+- `dataset.jsonl` — 100 test cases drawn from real production rules, not
   invented examples: DM code handling, narration vs. on-screen naming
   ("Olimáqui" spoken, "Olimach" on screen), sources never appearing in the
   video itself, CTA format, duration limits, out-of-scope refusal, and
@@ -23,7 +23,7 @@ instead of relying on impressions.
 
 ![Scoring coverage](scoring-coverage.png)
 
-25 of the 60 cases are checked automatically by the scorer; the other 35
+36 of the 100 cases are checked automatically by the scorer; the other 64
 are judgment cases flagged for manual review. Agent pass-rate charts will
 land here after the first real run — no results are claimed before that.
 
@@ -38,7 +38,7 @@ Work in progress, started December 2026. The dataset and scorer are ready
 and tested; no agent run has been scored yet, so there are no results to
 claim. Next, in order:
 
-1. Run the script/storyboard-check cases (24 of 60) against the real agent
+1. Run the script/storyboard-check cases (40 of 100) against the real agent
    flow; record pass rate, latency and cost.
 2. One prompt change, re-run the same cases, report before/after.
 3. Add the DM/comment triage cases once the first loop is measured.
