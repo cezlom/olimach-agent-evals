@@ -17,6 +17,16 @@ instead of relying on impressions.
   `expected_contains` / `expected_not_contains` are checked automatically;
   judgment cases are flagged for manual review, never auto-approved.
 
+## Dataset at a glance
+
+![Eval cases by category](dataset-by-category.png)
+
+![Scoring coverage](scoring-coverage.png)
+
+13 of the 24 cases are checked automatically by the scorer; the other 11
+are judgment cases flagged for manual review. Agent pass-rate charts will
+land here after the first real run — no results are claimed before that.
+
 ## How to run
 
 1. Generate `outputs.jsonl`, one line per case: `{"id": "dm-01", "output": "..."}`
