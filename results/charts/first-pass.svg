@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="192" viewBox="0 0 720 192" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="720" height="192" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#1f2328">First-pass approval rate</text>
+<text x="290" y="63.4" font-size="13" text-anchor="end" fill="#1f2328">script: approved first time</text>
+<rect x="300" y="48" width="260.1" height="22" rx="3" fill="#2f6db5"/>
+<text x="566.1" y="63.4" font-size="13" fill="#59636e">55%</text>
+<text x="290" y="93.4" font-size="13" text-anchor="end" fill="#1f2328">script: no producer failure first time</text>
+<rect x="300" y="78" width="321.6" height="22" rx="3" fill="#2b8a57"/>
+<text x="627.6" y="93.4" font-size="13" fill="#59636e">68%</text>
+<text x="290" y="123.4" font-size="13" text-anchor="end" fill="#1f2328">storyboard: approved first time</text>
+<rect x="300" y="108" width="326.4" height="22" rx="3" fill="#2f6db5"/>
+<text x="632.4" y="123.4" font-size="13" fill="#59636e">69%</text>
+<text x="290" y="153.4" font-size="13" text-anchor="end" fill="#1f2328">storyboard: no producer failure first time</text>
+<rect x="300" y="138" width="350.0" height="22" rx="3" fill="#2b8a57"/>
+<text x="656.0" y="153.4" font-size="13" fill="#59636e">74%</text>
+<line x1="300" y1="42" x2="300" y2="172" stroke="#d1d9e0"/>
+</svg>
