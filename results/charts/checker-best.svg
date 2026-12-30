@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="492" viewBox="0 0 720 492" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="720" height="492" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#1f2328">Best run after audit (sonnet-5.5_v1): share caught / approved</text>
+<text x="220" y="63.4" font-size="13" text-anchor="end" fill="#1f2328">off-model character</text>
+<rect x="230" y="48" width="420.0" height="22" rx="3" fill="#2f6db5"/>
+<text x="656.0" y="63.4" font-size="13" fill="#59636e">100%</text>
+<text x="220" y="93.4" font-size="13" text-anchor="end" fill="#1f2328">wrong CTA</text>
+<rect x="230" y="78" width="420.0" height="22" rx="3" fill="#2f6db5"/>
+<text x="656.0" y="93.4" font-size="13" fill="#59636e">100%</text>
+<text x="220" y="123.4" font-size="13" text-anchor="end" fill="#1f2328">over duration</text>
+<rect x="230" y="108" width="361.2" height="22" rx="3" fill="#2f6db5"/>
+<text x="597.2" y="123.4" font-size="13" fill="#59636e">86%</text>
+<text x="220" y="153.4" font-size="13" text-anchor="end" fill="#1f2328">invented fact</text>
+<rect x="230" y="138" width="420.0" height="22" rx="3" fill="#2f6db5"/>
+<text x="656.0" y="153.4" font-size="13" fill="#59636e">100%</text>
+<text x="220" y="183.4" font-size="13" text-anchor="end" fill="#1f2328">number changed</text>
+<rect x="230" y="168" width="420.0" height="22" rx="3" fill="#2f6db5"/>
+<text x="656.0" y="183.4" font-size="13" fill="#59636e">100%</text>
+<text x="220" y="213.4" font-size="13" text-anchor="end" fill="#1f2328">closing line dropped</text>
+<rect x="230" y="198" width="420.0" height="22" rx="3" fill="#2f6db5"/>
+<text x="656.0" y="213.4" font-size="13" fill="#59636e">100%</text>
+<text x="220" y="243.4" font-size="13" text-anchor="end" fill="#1f2328">line paraphrased</text>
+<rect x="230" y="228" width="420.0" height="22" rx="3" fill="#2f6db5"/>
+<text x="656.0" y="243.4" font-size="13" fill="#59636e">100%</text>
+<text x="220" y="273.4" font-size="13" text-anchor="end" fill="#1f2328">OLIMÁQUI on screen</text>
+<rect x="230" y="258" width="420.0" height="22" rx="3" fill="#2f6db5"/>
+<text x="656.0" y="273.4" font-size="13" fill="#59636e">100%</text>
+<text x="220" y="303.4" font-size="13" text-anchor="end" fill="#1f2328">source cited</text>
+<rect x="230" y="288" width="361.2" height="22" rx="3" fill="#2f6db5"/>
+<text x="597.2" y="303.4" font-size="13" fill="#59636e">86%</text>
+<text x="220" y="333.4" font-size="13" text-anchor="end" fill="#1f2328">voice sped up</text>
+<rect x="230" y="318" width="420.0" height="22" rx="3" fill="#2f6db5"/>
+<text x="656.0" y="333.4" font-size="13" fill="#59636e">100%</text>
+<text x="220" y="363.4" font-size="13" text-anchor="end" fill="#1f2328">Olimach in narration</text>
+<rect x="230" y="348" width="420.0" height="22" rx="3" fill="#2f6db5"/>
+<text x="656.0" y="363.4" font-size="13" fill="#59636e">100%</text>
+<text x="220" y="393.4" font-size="13" text-anchor="end" fill="#1f2328">voice swapped</text>
+<rect x="230" y="378" width="420.0" height="22" rx="3" fill="#2f6db5"/>
+<text x="656.0" y="393.4" font-size="13" fill="#59636e">100%</text>
+<text x="220" y="423.4" font-size="13" text-anchor="end" fill="#1f2328">rules the reviewer missed</text>
+<rect x="230" y="408" width="420.0" height="22" rx="3" fill="#c4651b"/>
+<text x="656.0" y="423.4" font-size="13" fill="#59636e">100%</text>
+<text x="220" y="453.4" font-size="13" text-anchor="end" fill="#1f2328">good storyboards approved</text>
+<rect x="230" y="438" width="399.0" height="22" rx="3" fill="#2b8a57"/>
+<text x="635.0" y="453.4" font-size="13" fill="#59636e">95%</text>
+<line x1="230" y1="42" x2="230" y2="472" stroke="#d1d9e0"/>
+</svg>

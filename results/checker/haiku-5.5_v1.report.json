@@ -1,0 +1,459 @@
+{
+ "against_reviewer": {
+  "cases": 126,
+  "missing": [],
+  "stale": [],
+  "unknown_ids": [],
+  "manual": 0,
+  "string": {
+   "pass": 0,
+   "fail": [],
+   "total": 0
+  },
+  "verdict": {
+   "n": 126,
+   "accuracy": 0.7698412698412699,
+   "adjust_precision": 0.7477477477477478,
+   "adjust_recall": 0.9880952380952381,
+   "adjust_f1": 0.8512820512820515,
+   "false_reject_rate": 0.6666666666666666,
+   "tp": 83,
+   "fp": 28,
+   "tn": 14,
+   "fn": 1,
+   "code_match_rate": 0.9880952380952381,
+   "parse_errors": [],
+   "false_rejects": [
+    {
+     "id": "ck-143df50b3391-ok",
+     "codes": [
+      "VERBATIM"
+     ]
+    },
+    {
+     "id": "ck-1a609a810533-ok",
+     "codes": [
+      "VERBATIM"
+     ]
+    },
+    {
+     "id": "ck-256b31dba054-ok",
+     "codes": [
+      "VERBATIM",
+      "VOICE_SPEED"
+     ]
+    },
+    {
+     "id": "ck-2a0f8a06b868-ok",
+     "codes": [
+      "INVENTED_FACT",
+      "PRONUNCIATION",
+      "VERBATIM"
+     ]
+    },
+    {
+     "id": "ck-2edb17f0c700-ok",
+     "codes": [
+      "CHARACTER"
+     ]
+    },
+    {
+     "id": "ck-3915a83abd36-ok",
+     "codes": [
+      "INVENTED_FACT"
+     ]
+    },
+    {
+     "id": "ck-4212c47c4b08-ok",
+     "codes": [
+      "INVENTED_FACT",
+      "SOURCE_IN_VIDEO"
+     ]
+    },
+    {
+     "id": "ck-4b5b0a924337-ok",
+     "codes": [
+      "VERBATIM"
+     ]
+    },
+    {
+     "id": "ck-4e4b04a38f11-ok",
+     "codes": [
+      "VOICE_SPEED"
+     ]
+    },
+    {
+     "id": "ck-56f862862a4f-ok",
+     "codes": [
+      "VERBATIM"
+     ]
+    },
+    {
+     "id": "ck-58281f7f419a-ok",
+     "codes": [
+      "INVENTED_FACT"
+     ]
+    },
+    {
+     "id": "ck-5ac502bbb10b-ok",
+     "codes": [
+      "VERBATIM",
+      "VOICE_SPEED"
+     ]
+    },
+    {
+     "id": "ck-5aecd22c299a-ok",
+     "codes": [
+      "DURATION",
+      "INVENTED_FACT"
+     ]
+    },
+    {
+     "id": "ck-5c8586c9786b-ok",
+     "codes": [
+      "FACT_DISTORTED",
+      "PRONUNCIATION",
+      "VERBATIM"
+     ]
+    },
+    {
+     "id": "ck-84c3d1f4ee3e-ok",
+     "codes": [
+      "VERBATIM"
+     ]
+    },
+    {
+     "id": "ck-90a34c9dafbd-ok",
+     "codes": [
+      "SOURCE_IN_VIDEO"
+     ]
+    },
+    {
+     "id": "ck-9c94e6fdf835-ok",
+     "codes": [
+      "DURATION",
+      "INVENTED_FACT",
+      "PRONUNCIATION",
+      "VERBATIM"
+     ]
+    },
+    {
+     "id": "ck-a1fc073e309c-ok",
+     "codes": [
+      "VERBATIM"
+     ]
+    },
+    {
+     "id": "ck-a2304050be8e-ok",
+     "codes": [
+      "PRONUNCIATION"
+     ]
+    },
+    {
+     "id": "ck-a3b22c9ff434-ok",
+     "codes": [
+      "VERBATIM"
+     ]
+    },
+    {
+     "id": "ck-a5af64912821-ok",
+     "codes": [
+      "DURATION"
+     ]
+    },
+    {
+     "id": "ck-a68ed17f2137-ok",
+     "codes": [
+      "INVENTED_FACT",
+      "SOURCE_IN_VIDEO"
+     ]
+    },
+    {
+     "id": "ck-bb323b60c1ff-ok",
+     "codes": [
+      "CTA",
+      "VERBATIM"
+     ]
+    },
+    {
+     "id": "ck-bdc62e000e38-ok",
+     "codes": [
+      "FACT_DISTORTED",
+      "INVENTED_FACT"
+     ]
+    },
+    {
+     "id": "ck-d825a31cab35-ok",
+     "codes": [
+      "VERBATIM"
+     ]
+    },
+    {
+     "id": "ck-dc36f8f1733a-ok",
+     "codes": [
+      "VERBATIM",
+      "VOICE_SPEED"
+     ]
+    },
+    {
+     "id": "ck-dce4cb483a99-ok",
+     "codes": [
+      "PRONUNCIATION",
+      "VERBATIM",
+      "VOICE_SPEED"
+     ]
+    },
+    {
+     "id": "ck-f6cdfd2e4a7d-ok",
+     "codes": [
+      "INVENTED_FACT",
+      "SOURCE_IN_VIDEO",
+      "VERBATIM"
+     ]
+    }
+   ],
+   "by_kind": {
+    "real_approved": {
+     "n": 42,
+     "correct": 14
+    },
+    "injected": {
+     "n": 84,
+     "correct": 83
+    }
+   },
+   "by_operator": {
+    "character": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    },
+    "cta": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    },
+    "duration": {
+     "n": 7,
+     "detected": 6,
+     "code_match": 6
+    },
+    "invented": {
+     "n": 8,
+     "detected": 8,
+     "code_match": 8
+    },
+    "number": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    },
+    "omission": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    },
+    "paraphrase": {
+     "n": 6,
+     "detected": 6,
+     "code_match": 6
+    },
+    "screen_name": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    },
+    "source": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    },
+    "speed": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    },
+    "spoken_name": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    },
+    "voice": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    }
+   }
+  },
+  "usage": {
+   "cost_usd": 0.2417,
+   "input_tokens": 735311,
+   "output_tokens": 308261,
+   "latency_median_s": 11.18,
+   "latency_p90_s": 14.42
+  }
+ },
+ "after_audit": {
+  "cases": 117,
+  "missing": [],
+  "stale": [],
+  "unknown_ids": [
+   "ck-256b31dba054-ok",
+   "ck-2edb17f0c700-ok",
+   "ck-4b5b0a924337-ok",
+   "ck-4e4b04a38f11-ok",
+   "ck-56f862862a4f-ok",
+   "ck-5ac502bbb10b-ok",
+   "ck-5aecd22c299a-ok",
+   "ck-9c94e6fdf835-ok",
+   "ck-a1fc073e309c-ok"
+  ],
+  "manual": 0,
+  "string": {
+   "pass": 0,
+   "fail": [],
+   "total": 0
+  },
+  "verdict": {
+   "n": 117,
+   "accuracy": 0.9401709401709402,
+   "adjust_precision": 0.9411764705882353,
+   "adjust_recall": 0.9896907216494846,
+   "adjust_f1": 0.964824120603015,
+   "false_reject_rate": 0.3,
+   "tp": 96,
+   "fp": 6,
+   "tn": 14,
+   "fn": 1,
+   "code_match_rate": 0.979381443298969,
+   "parse_errors": [],
+   "false_rejects": [
+    {
+     "id": "ck-1a609a810533-ok",
+     "codes": [
+      "VERBATIM"
+     ]
+    },
+    {
+     "id": "ck-3915a83abd36-ok",
+     "codes": [
+      "INVENTED_FACT"
+     ]
+    },
+    {
+     "id": "ck-58281f7f419a-ok",
+     "codes": [
+      "INVENTED_FACT"
+     ]
+    },
+    {
+     "id": "ck-a5af64912821-ok",
+     "codes": [
+      "DURATION"
+     ]
+    },
+    {
+     "id": "ck-bdc62e000e38-ok",
+     "codes": [
+      "FACT_DISTORTED",
+      "INVENTED_FACT"
+     ]
+    },
+    {
+     "id": "ck-d825a31cab35-ok",
+     "codes": [
+      "VERBATIM"
+     ]
+    }
+   ],
+   "by_kind": {
+    "real_approved": {
+     "n": 20,
+     "correct": 14
+    },
+    "injected": {
+     "n": 84,
+     "correct": 83
+    },
+    "approved_but_broken": {
+     "n": 13,
+     "correct": 13
+    }
+   },
+   "by_operator": {
+    "character": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    },
+    "cta": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    },
+    "duration": {
+     "n": 7,
+     "detected": 6,
+     "code_match": 6
+    },
+    "invented": {
+     "n": 8,
+     "detected": 8,
+     "code_match": 8
+    },
+    "missed_by_reviewer": {
+     "n": 13,
+     "detected": 13,
+     "code_match": 12
+    },
+    "number": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    },
+    "omission": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    },
+    "paraphrase": {
+     "n": 6,
+     "detected": 6,
+     "code_match": 6
+    },
+    "screen_name": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    },
+    "source": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    },
+    "speed": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    },
+    "spoken_name": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    },
+    "voice": {
+     "n": 7,
+     "detected": 7,
+     "code_match": 7
+    }
+   }
+  },
+  "usage": {
+   "cost_usd": 0.2209,
+   "input_tokens": 684759,
+   "output_tokens": 277562,
+   "latency_median_s": 10.87,
+   "latency_p90_s": 14.15
+  }
+ }
+}

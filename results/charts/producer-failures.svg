@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="372" viewBox="0 0 720 372" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="720" height="372" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="600" fill="#1f2328">Why proposals were sent back: producer failures (46 decisions)</text>
+<text x="220" y="63.4" font-size="13" text-anchor="end" fill="#1f2328">VERBATIM</text>
+<rect x="230" y="48" width="420.0" height="22" rx="3" fill="#2f6db5"/>
+<text x="656.0" y="63.4" font-size="13" fill="#59636e">19</text>
+<text x="220" y="93.4" font-size="13" text-anchor="end" fill="#1f2328">PRONUNCIATION</text>
+<rect x="230" y="78" width="243.2" height="22" rx="3" fill="#2f6db5"/>
+<text x="479.2" y="93.4" font-size="13" fill="#59636e">11</text>
+<text x="220" y="123.4" font-size="13" text-anchor="end" fill="#1f2328">FACT_DISTORTED</text>
+<rect x="230" y="108" width="198.9" height="22" rx="3" fill="#2f6db5"/>
+<text x="434.9" y="123.4" font-size="13" fill="#59636e">9</text>
+<text x="220" y="153.4" font-size="13" text-anchor="end" fill="#1f2328">INVENTED_FACT</text>
+<rect x="230" y="138" width="176.8" height="22" rx="3" fill="#2f6db5"/>
+<text x="412.8" y="153.4" font-size="13" fill="#59636e">8</text>
+<text x="220" y="183.4" font-size="13" text-anchor="end" fill="#1f2328">OMISSION</text>
+<rect x="230" y="168" width="176.8" height="22" rx="3" fill="#2f6db5"/>
+<text x="412.8" y="183.4" font-size="13" fill="#59636e">8</text>
+<text x="220" y="213.4" font-size="13" text-anchor="end" fill="#1f2328">CTA</text>
+<rect x="230" y="198" width="132.6" height="22" rx="3" fill="#2f6db5"/>
+<text x="368.6" y="213.4" font-size="13" fill="#59636e">6</text>
+<text x="220" y="243.4" font-size="13" text-anchor="end" fill="#1f2328">VOICE_SPEED</text>
+<rect x="230" y="228" width="110.5" height="22" rx="3" fill="#2f6db5"/>
+<text x="346.5" y="243.4" font-size="13" fill="#59636e">5</text>
+<text x="220" y="273.4" font-size="13" text-anchor="end" fill="#1f2328">CHARACTER</text>
+<rect x="230" y="258" width="110.5" height="22" rx="3" fill="#2f6db5"/>
+<text x="346.5" y="273.4" font-size="13" fill="#59636e">5</text>
+<text x="220" y="303.4" font-size="13" text-anchor="end" fill="#1f2328">DURATION</text>
+<rect x="230" y="288" width="88.4" height="22" rx="3" fill="#2f6db5"/>
+<text x="324.4" y="303.4" font-size="13" fill="#59636e">4</text>
+<text x="220" y="333.4" font-size="13" text-anchor="end" fill="#1f2328">VOICE</text>
+<rect x="230" y="318" width="44.2" height="22" rx="3" fill="#2f6db5"/>
+<text x="280.2" y="333.4" font-size="13" fill="#59636e">2</text>
+<line x1="230" y1="42" x2="230" y2="352" stroke="#d1d9e0"/>
+</svg>
